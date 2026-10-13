@@ -67,6 +67,7 @@ html[data-theme="light"] .nav-link { color: #5f7488; }
 html[data-theme="light"] .nav-link:hover { color: #11263a; }
 html[data-theme="light"] .mobile-link { color: #334e68; }
 html[data-theme="light"] .mobile-link:hover { color: #11263a; background: #e4eef6; }
+html[data-theme="light"] #loader-text { color: #000000; }
 
 /* Light theme component contract. These rules deliberately follow the generic
    utility remaps above, so opaque dark gradients and component defaults cannot
@@ -290,6 +291,22 @@ html {
   border-bottom: 1px solid rgba(28, 54, 88, 0.6);
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
 }
+
+/* Keep the company mark readable over the dark scrolled navigation. */
+html[data-theme="dark"] #navbar .brand-name,
+html:not([data-theme="light"]) #navbar .brand-name {
+  color: #f8fafc !important;
+}
+html[data-theme="dark"] #navbar .brand-tagline,
+html:not([data-theme="light"]) #navbar .brand-tagline {
+  color: #34d399 !important;
+}
+html[data-theme="light"] #navbar .brand-name { color: #102a43 !important; }
+html[data-theme="light"] #navbar .brand-tagline { color: #047857 !important; }
+/* At the top of the video hero, retain light brand copy; the scrolled light
+   navbar switches back to navy text through the rules above. */
+html[data-theme="light"] #navbar:not(.scrolled) .brand-name { color: #fff !important; }
+html[data-theme="light"] #navbar:not(.scrolled) .brand-tagline { color: #6ee7b7 !important; }
 
 /* Form */
 .form-input {
