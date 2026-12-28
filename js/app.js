@@ -154,7 +154,7 @@ function renderIndustries() {
         <img src="${i.img}" alt="${i.name}" loading="lazy" />
         <div class="industry-overlay"></div>
       </div>
-      <h4 class="text-white font-medium text-sm relative z-10">${i.name}</h4>
+      <h4 class="text-white font-medium text-sm relative z-10" id = "industries">${i.name}</h4>
     </div>
   `).join('');
 }

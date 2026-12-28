@@ -168,6 +168,7 @@ html[data-theme="light"] footer { background: #eaf3f9 !important; border-color: 
 html[data-theme="light"] #back-to-top { background: var(--surface-primary) !important; border-color: var(--border-color) !important; box-shadow: 0 8px 20px -12px var(--shadow-color); }
 html[data-theme="light"] .product-img-wrap { background: var(--surface-secondary); }
 html[data-theme="light"] .about-visual { border-color: var(--border-color); }
+html[data-theme="light"] #industries { color: white !important} 
 
 body,
 #navbar,
@@ -396,6 +397,28 @@ html[data-theme="light"] #navbar .brand-tagline { color: #047857 !important; }
    navbar switches back to navy text through the rules above. */
 html[data-theme="light"] #navbar:not(.scrolled) .brand-name { color: #fff !important; }
 html[data-theme="light"] #navbar:not(.scrolled) .brand-tagline { color: #6ee7b7 !important; }
+/* The initial navbar sits over the dark hero video in light mode too. */
+html[data-theme="light"] #navbar:not(.scrolled) .nav-link { color: #dbeafe !important; }
+html[data-theme="light"] #navbar:not(.scrolled) .nav-link:hover { color: #fff !important; background: rgba(14, 165, 233, .18); }
+html[data-theme="light"] #navbar:not(.scrolled) .nav-link.active { color: #7dd3fc !important; background: rgba(14, 165, 233, .2); }
+
+/* Prevent viewport-width overlays or the mobile panel from creating a right-side gutter. */
+html, body { max-width: 100%; overflow-x: clip; }
+#navbar, #mobile-menu { max-width: 100%; }
+#home [class~="bg-[#0008]"] { width: 100% !important; inset: 0; }
+
+/* The long loader tagline remains centered and intentionally wraps on phones. */
+#global-loader { overflow: hidden; }
+@media (max-width: 639px) {
+  #global-loader > p {
+    width: min(21rem, calc(100% - 2.5rem));
+    margin-inline: auto;
+    text-align: center;
+    text-wrap: balance;
+    letter-spacing: .08em;
+    line-height: 1.55;
+  }
+}
 
 /* Form */
 .form-input {
