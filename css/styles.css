@@ -153,8 +153,6 @@ html[data-theme="light"] #customers { background: var(--bg-secondary); border-to
 html[data-theme="light"] #customers > .relative { padding-inline: 0; overflow: hidden; }
 html[data-theme="light"] .partner-pill { background: var(--surface-primary); border-color: var(--border-color); color: var(--text-secondary); box-shadow: 0 8px 20px -16px var(--shadow-color); }
 html[data-theme="light"] .partner-pill:hover { color: var(--accent); border-color: #72b8dc; background: #f2faff; }
-html[data-theme="light"] .partner-logo--dark { display: none; }
-html[data-theme="light"] .partner-logo--light { display: block; }
 
 html[data-theme="light"] .faq-item button { color: var(--text-primary); }
 html[data-theme="light"] .faq-item button:hover,
@@ -640,14 +638,6 @@ html, body { max-width: 100%; overflow-x: clip; }
 .partner-logo--compact {
   height: 1.05rem;
   max-width: 5.5rem;
-}
-
-.partner-logo--light {
-  display: none;
-}
-
-.partner-logo--dark {
-  display: block;
 }
 
 .partner-name {
